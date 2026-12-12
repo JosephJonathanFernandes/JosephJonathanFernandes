@@ -21,7 +21,7 @@ B.E. Computer Engineering · AI/ML Honors · GEC Goa · CGPA 9.74
 
 ## Summary
 
-Software Engineer on the AUTOSAR team at **Visteon Corporation** (Goa), working on automation testing, tooling and QA for production automotive software. Joined full-time in August 2026 after an automotive embedded systems internship and graduating in Computer Engineering (AI/ML Honors). Background spans production ECU testing, real-time AI/ML systems, and full-stack development.
+Software Engineer on the AUTOSAR team at **Visteon Corporation** (Goa), working on test automation, tooling, QA and development for production automotive software. I enjoy automating repetitive work, building tools, scripting, and hunting down defects. Joined full-time in August 2026 after an automotive embedded systems internship and graduating in Computer Engineering (AI/ML Honors). Background spans production ECU testing, real-time AI/ML systems, and full-stack development.
 
 - Achieved 100% unit-test coverage across 14 AUTOSAR production modules at Visteon using VectorCAST
 - Built Vāksetu, a real-time ISL recognition system: 97.36% accuracy on 300 sign classes (held-out validation split), 60+ FPS on CPU; paper presented at EMPOWER 2026, IIT Delhi
@@ -35,12 +35,12 @@ Software Engineer on the AUTOSAR team at **Visteon Corporation** (Goa), working 
 ### Software Engineer 1 · Visteon Corporation
 **August 2026 – Present · Goa · AUTOSAR Team**
 
-Automation testing, tool creation and QA on production AUTOSAR software.
+Test automation, tool creation, scripting, QA, defect finding and development work on production AUTOSAR software.
 
 **Key contributions:**
 - Built a desktop GUI tool (shipped as an executable) that fills a multi-sheet Excel test report from text and image inputs, with drafts, autosave, image pasting, test-case cloning and reusable templates; cut a 40–50 minute manual report task to about 5–10 minutes
 
-**Tools & standards:** VectorCAST · GitLab · JIRA · AUTOSAR · MISRA-C · CERT-C · Python
+**Tools & standards:** Robot Framework · VectorCAST · GitLab · JIRA · AUTOSAR · MISRA-C · CERT-C · Python · Canoe · Canalyzer · Klocwork · Linux · Git · UDS ·  Diagnostics 
 
 ---
 
@@ -87,7 +87,8 @@ Embedded in a 7-person team responsible for production-grade AUTOSAR ECU modules
 | **Embedded & Systems** | C · C++ · Embedded C · AUTOSAR · MISRA-C · CERT-C · CAN · UDS · VectorCAST · Klocwork · Linux |
 | **Backend & Web** | Python · Flask · FastAPI · React · TypeScript · SQL · REST APIs |
 | **AI / ML** | PyTorch · ONNX Runtime · MediaPipe · spaCy · Groq API · RAG Pipelines · Streamlit |
-| **Tooling & Practices** | Git · GitLab · GitHub Actions · JIRA · WSL2 · Unit Testing · Static Analysis · Test Automation · Agile/Scrum |
+| **Testing, Automation & Tooling** | Robot Framework · VectorCAST · Unit Testing · Test Automation · Scripting · Internal Tool Development · Static Analysis · QA / Defect Analysis |
+| **Dev Practices** | Git · GitLab · GitHub Actions · JIRA · WSL2 · Agile/Scrum |
 
 ---
 
