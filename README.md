@@ -4,7 +4,7 @@
 
 **Software Engineer — Automotive Embedded Systems & AI/ML**
 
-B.E. Computer Engineering (AI/ML Honors) · GEC Goa · CGPA 9.78 · Goa, India
+B.E. Computer Engineering (AI/ML Honors) · GEC Goa · CGPA 9.74 · Goa, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jjf--eight.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://jjf-eight.vercel.app/)
 &nbsp;
@@ -97,7 +97,7 @@ Embedded in a 7-person team responsible for production-grade AUTOSAR ECU modules
 
 **B.E. Computer Engineering** — Goa College of Engineering, Farmagudi, Ponda, Goa
 - Specialization: AI/ML Honors
-- CGPA: **9.778** | 2022–2026
+- CGPA: **9.74** | 2022–2026
 - GATE Qualified: **CSE** and **DA** streams
 
 ---
