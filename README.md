@@ -24,7 +24,7 @@ B.E. Computer Engineering · AI/ML Honors · GEC Goa · CGPA 9.74
 Software Engineer on the AUTOSAR team at **Visteon Corporation** (Goa), working on test automation, tooling, QA and development for production automotive software. I enjoy automating repetitive work, building tools, scripting, and hunting down defects. Joined full-time in August 2026 after an automotive embedded systems internship and graduating in Computer Engineering (AI/ML Honors). Background spans production ECU testing, real-time AI/ML systems, and full-stack development.
 
 - Achieved 100% unit-test coverage across 14 AUTOSAR production modules at Visteon using VectorCAST
-- Built Vāksetu, a real-time ISL recognition system: 97.36% accuracy on 300 sign classes (held-out validation split), 60+ FPS on CPU; paper presented at EMPOWER 2026, IIT Delhi
+- Built Vāksetu, a real-time ISL recognition system: 93.30%–95.35% duplicate-filtered accuracy on 300 sign classes (97.36% on random clip-level split), 2.37 ms p50 ONNX Runtime CPU inference (~6.2× faster than PyTorch); paper presented at EMPOWER 2026, IIT Delhi and abstract at ICMAI-MAC 2026, NIT Goa.
 - GATE qualified in both CSE and DA; 55 NPTEL courses completed at top distinction tiers
 - HackAura 2025 — 1st place; HackIndia Spark 3 2025 — Top 7 of 80+ teams
 
@@ -68,7 +68,7 @@ Embedded in a 7-person team responsible for production-grade AUTOSAR ECU modules
 
 | Project | Impact | Stack |
 |---|---|---|
-| **[Vāksetu](https://github.com/JosephJonathanFernandes)** — Edge-Optimized ISL Recognition *(Final Year)* | 97.36% accuracy on 300 sign classes (held-out validation split) · 60+ FPS CPU inference · ONNX deployment · dataset of 118,114 samples [released on Zenodo](https://zenodo.org/records/23004815) · presented at EMPOWER 2026 (IIT Delhi) · accepted for oral presentation at ICMAI-MAC 2026 (NIT Goa) | Python, PyTorch, ONNX Runtime, MediaPipe, spaCy |
+| **[Vāksetu](https://github.com/JosephJonathanFernandes/sign_to_text_module)** — Edge-Optimized ISL Recognition *(Final Year)* | 93.30%–95.35% duplicate-filtered accuracy on 300 signs (88.61% on 301 classes at `< 0.99`) · 2.37 ms p50 ONNX Runtime CPU inference (~6.2× faster than PyTorch) · [code/weights on Zenodo (DOI: 10.5281/zenodo.25888902)](https://doi.org/10.5281/zenodo.25888902) · dataset of 118,114 samples [released on Zenodo](https://zenodo.org/records/23004815) · presented at EMPOWER 2026 (IIT Delhi) · accepted for oral presentation at ICMAI-MAC 2026 (NIT Goa) | Python, PyTorch, ONNX Runtime, MediaPipe, spaCy |
 | **[Exoscope](https://nasaexoscope.vercel.app/)** — NASA Space Apps Challenge | AI exoplanet detection + RAG chatbot; Team of 4 | React, TypeScript, FastAPI, Groq API |
 | **[CrowdSense](https://github.com/JosephJonathanFernandes/CrowdSense)** — Disaster Detection | Real-time NLP-based social media monitoring with SMS alert pipeline | Python, Flask, spaCy, Twilio, SQLite |
 | **[AstroDesk](https://github.com/JosephJonathanFernandes/astrodesk)** — Coders Club 2025 · [Live](https://astrodesk.onrender.com/) | Real-time NEO tracking · 3D orbital visualization · multi-agent AI story generation | Python, Flask, Groq, Skyfield, NASA APIs |
