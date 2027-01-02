@@ -4,7 +4,7 @@
 
 **Software Engineer — Automotive Embedded Systems & AI/ML**
 
-B.E. Computer Engineering · AI/ML Honors · GEC Goa · CGPA 9.74
+B.E. Computer Engineering (AI/ML Honors) · GEC Goa · CGPA 9.78 · Goa, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jjf--eight.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://jjf-eight.vercel.app/)
 &nbsp;
@@ -12,8 +12,9 @@ B.E. Computer Engineering · AI/ML Honors · GEC Goa · CGPA 9.74
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseph--jonathan--fernandes-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-jonathan-fernandes/)
 &nbsp;
+[![Medium](https://img.shields.io/badge/Medium-Technical_Articles-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@josephfernandes273)
+&nbsp;
 [![GitRoll](https://img.shields.io/badge/GitRoll-Code_Profile-00C853?style=flat-square&logo=git&logoColor=white)](https://gitroll.io/profile/u4C3j8q7Z5Dfo3CM3DGcEeo9A8Fn2)
-[![Medium](https://img.shields.io/badge/Medium-Read_My_Articles-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@josephfernandes273)
 
 </div>
 
@@ -38,9 +39,9 @@ Software Engineer on the AUTOSAR team at **Visteon Corporation** (Goa), working 
 Test automation, tool creation, scripting, QA, defect finding and development work on production AUTOSAR software.
 
 **Key contributions:**
-- Built a desktop GUI tool (shipped as an executable) that fills a multi-sheet Excel test report from text and image inputs, with drafts, autosave, image pasting, test-case cloning and reusable templates; cut a 40–50 minute manual report task to about 5–10 minutes
+- Built a desktop GUI tool (shipped as an executable) that fills a multi-sheet Excel test report from text and image inputs, with drafts, autosave, image pasting, test-case cloning and reusable templates; **cut a 40–50 minute manual report task to 5–10 minutes**
 
-**Tools & standards:** Robot Framework · VectorCAST · GitLab · JIRA · AUTOSAR · MISRA-C · CERT-C · Python · Canoe · Canalyzer · Klocwork · Linux · Git · UDS ·  Diagnostics 
+**Tools & standards:** Robot Framework · VectorCAST · GitLab · JIRA · AUTOSAR · MISRA-C · CERT-C · Python · CANoe · CANalyzer · Klocwork · Linux · Git · UDS · Diagnostics
 
 ---
 
@@ -111,7 +112,7 @@ Embedded in a 7-person team responsible for production-grade AUTOSAR ECU modules
 | 2025 | **HackIndia Spark 3** — Top 7 of 80+ teams, Goa region |
 | 2025 | **Infofest, Goa University** — 1st place |
 | 2025 & 2026 | **GATE** — Qualified in Computer Science (CSE) and Data Analytics (DA) |
-| Ongoing | **NPTEL** — 47 courses; Domain Scholar (Programming & Data Science), Superstar, Megastar, Evangelist |
+| Ongoing | **NPTEL** — 55 courses; Domain Scholar (Programming & Data Science), Superstar, Megastar, Evangelist |
 | 2023, 2025, 2026 | **Technix Quiz** — Co-organized state-level technical quiz |
 | Multiple | 1st-place and 2nd-place finishes in inter-college debates, quizzes, and coding competitions |
 | 2023–2025 | **CodeChef** rating 1025 · **HackerRank** — C, Python, SQL, Java badges |
@@ -128,17 +129,17 @@ Articles on embedded C on [Medium](https://medium.com/@josephfernandes273), incl
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=JosephJonathanFernandes&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&icon_color=555555&text_color=333333&ring_color=111111" height="170"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=JosephJonathanFernandes&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&ring_color=58a6ff" alt="Joseph's GitHub Stats" height="170"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JosephJonathanFernandes&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=333333" height="170"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JosephJonathanFernandes&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e" alt="Top Languages" height="170"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=JosephJonathanFernandes&hide_border=true&background=ffffff&stroke=dddddd&ring=111111&fire=111111&currStreakNum=111111&sideNums=555555&currStreakLabel=555555&sideLabels=555555&dates=888888" />
+<img src="https://streak-stats.demolab.com?user=JosephJonathanFernandes&hide_border=true&background=00000000&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=58a6ff&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/JosephJonathanFernandes/JosephJonathanFernandes/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/JosephJonathanFernandes/JosephJonathanFernandes/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 
 </div>
 
