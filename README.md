@@ -83,29 +83,42 @@ Embedded in a 7-person team responsible for production-grade AUTOSAR ECU modules
 - **Open Science:** Code & weights on [Zenodo (DOI: 10.5281/zenodo.25888902)](https://doi.org/10.5281/zenodo.25888902) · 118,114-sample dataset [released on Zenodo](https://zenodo.org/records/23004815).
 - **Recognition:** Paper presented at **EMPOWER 2026 (IIT Delhi)**; accepted for oral presentation at **ICMAI-MAC 2026 (NIT Goa)**.
 
-### [Exoscope](https://nasaexoscope.vercel.app/) — NASA Space Apps Challenge
+### [goldbach-simd](https://github.com/JosephJonathanFernandes/goldbach-simd) — High-Throughput SIMD Goldbach Verifier
+`C++` · `AVX2` · `Multithreading`
+- Cache-blocked segmented bucket sieve with **AVX2 bit-parallel checks**, multithreading, and checkpointing.
+- Verifies up to **$10^{12}$ in ~3.3 minutes** (**~4.3B evens/s** peak throughput).
+
+### [realtime-cdag-cosched-sim](https://github.com/JosephJonathanFernandes/realtime-cdag-cosched-sim) — Real-Time Conditional DAG Co-Scheduling Simulator
+`C++17` · `Discrete-Event Simulation`
+- Simulates real-time co-scheduling and branch-adaptive reprioritization of computational tasks and network messages in conditional DAGs under shared-channel contention.
+
+### [connect4-selective-search](https://github.com/JosephJonathanFernandes/connect4-selective-search) — 64-Bit Bitboard Alpha-Beta Search Study
+`C++17` · `Python`
+- Reproducible empirical study of lazy evaluation and selective root deepening in Connect Four alpha-beta search, benchmarked against Pascal Pons' exact solver on a CPU-only laptop.
+
+### [DevClean](https://github.com/JosephJonathanFernandes/DevClean) · [autogit-cli](https://github.com/JosephJonathanFernandes/autogit-cli) — Developer Tooling
+`Python` · `Go` · `Homebrew` · `Scoop`
+- **DevClean:** Filesystem-first storage auditor and transactional cleanup engine for developer workstations (distributed via Homebrew & Scoop).
+- **autogit-cli:** Lightweight Go CLI that watches Git repositories, runs pre-commit checks, generates Conventional Commits, and pushes automatically.
+
+### [Exoscope](https://nasaexoscope.vercel.app/) ([Frontend](https://github.com/JosephJonathanFernandes/Nasa-Space-Hackathon-WizCoders-frontend) · [Backend](https://github.com/JosephJonathanFernandes/Nasa-Space-Hackathon-WizCoders-backend)) — NASA Space Apps Challenge
 `React` · `TypeScript` · `FastAPI` · `Groq API`
-- AI-powered exoplanet detection platform paired with a **RAG chatbot** for interactive astronomical exploration (Team of 4).
-
-### [AstroDesk](https://github.com/JosephJonathanFernandes/astrodesk) · [Live Demo](https://astrodesk.onrender.com/) — Coders Club 2025
-`Python` · `Flask` · `Groq` · `Skyfield` · `NASA APIs`
-- Real-time Near-Earth Object (NEO) tracking with **3D orbital visualization** and multi-agent AI story generation.
-
-### [CrowdSense](https://github.com/JosephJonathanFernandes/CrowdSense) — Real-Time Disaster Detection
-`Python` · `Flask` · `spaCy` · `Twilio` · `SQLite`
-- NLP-based social media monitoring pipeline with automated **SMS alert dispatching** for emergency response.
+- AI-powered exoplanet detection platform with ML light-curve analysis and a **RAG chatbot** (Team of 4).
 
 <details>
-<summary><strong>More Projects (5)</strong> — Symbolic AI, Computer Vision, C/C++ Systems & Networking</summary>
+<summary><strong>More Projects (8)</strong> — AI Systems, Full-Stack & Networking</summary>
 
 <br/>
 
 | Project | Description | Stack |
 |---|---|---|
-| **[TaskExpert](https://github.com/JosephJonathanFernandes/HackIndia-Spark-3-2025-WizCoders)** *(HackIndia Spark 3)* | Knowledge-graph task scheduler with dependency resolution using symbolic AI (MeTTa) | Python, MeTTa, Hyperon, AtomSpace |
+| **[TechPulse](https://github.com/JosephJonathanFernandes/TechPulse)** | Personal tech intelligence system with event clustering, knowledge graph, anomaly detection, Flask dashboard & WhatsApp briefings | Python, Flask, NLP |
+| **[AstroDesk](https://github.com/JosephJonathanFernandes/astrodesk)** · [Live](https://astrodesk.onrender.com/) | Real-time Near-Earth Object tracking with 3D orbital visualization & multi-agent AI story generation | Python, Flask, Groq, Skyfield |
+| **[CrowdSense](https://github.com/JosephJonathanFernandes/CrowdSense)** | Real-time disaster detection analyzing tweets with anomaly detection, spaCy NER, Leaflet & Twilio SMS | Python, Flask, spaCy, Twilio |
+| **[PaperTrail](https://github.com/JosephJonathanFernandes/PaperTrail)** | Verifies cited papers against CrossRef, OpenAlex & Semantic Scholar to catch fabricated citations and locate legal open-access copies | Python |
+| **[TaskExpert](https://github.com/JosephJonathanFernandes/HackIndia-Spark-3-2025-WizCoders)** *(HackIndia Spark 3)* | Knowledge-graph task scheduler with dependency resolution using symbolic AI (MeTTa) | Python, MeTTa, Hyperon |
 | **[EcoSort-AI](https://github.com/JosephJonathanFernandes/EcoSort-AI)** *(Global AI Buildathon)* | 6-class waste classification with gamified eco-points reward system | Python, Flask, PyTorch |
 | **[CmdBridge](https://github.com/JosephJonathanFernandes/CmdBridge)** | Cross-platform natural-language terminal assistant | C |
-| **[Collatz Sequence Analyzer](https://github.com/JosephJonathanFernandes/high-performance-collatz-analyzer)** | 21-module multithreaded research platform for Collatz sequence analysis | C++ |
 | **[Advanced Port Scanner](https://github.com/JosephJonathanFernandes/advanced-port-scanner)** | Multi-threaded network scanner with GUI, banner grabbing, and export | Python, Tkinter, Matplotlib |
 
 </details>
